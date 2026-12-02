@@ -1,7 +1,8 @@
 ### OFF НА РУССКОМ ЯЗЫКЕ ТЕПЕРЬ НА PSP!
 ----------------
 
-<img width="1800" height="2700" alt="Новий проєкт (2)" src="https://github.com/user-attachments/assets/b5583b2e-9044-4f83-b18c-46226b23b6df" />
+<img width="1800" height="2700" alt="Новий проєкт (2) (1)" src="https://github.com/user-attachments/assets/d67b52cd-d18f-4d1b-a12b-3d1adc0119bf" />
+
 
 ----------------
 Порт игры OFF (2008) на PlayStation Portable.
